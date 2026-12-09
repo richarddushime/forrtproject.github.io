@@ -32,7 +32,7 @@
     ],
     "tags": [
         "Medical Education",
-        "Open Educational Resources (OER)",
+        "Open Educational Resources",
         "Project Tulip",
         "Accessibility",
         "Collaboration"
@@ -43,5 +43,5 @@
     "in-clusters": false,
     "pdf name": "",
     "apa reference": "",
-    "lastmod": "2026-10-26"
+    "lastmod": "2026-12-09"
 }

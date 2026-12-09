@@ -21,7 +21,7 @@
         "French",
         "Spanish",
         "German",
-        "Portugese",
+        "Portuguese",
         "Turkish",
         "Greek",
         "Slovak",
@@ -57,5 +57,5 @@
     "in-clusters": false,
     "pdf name": "",
     "apa reference": "",
-    "lastmod": "2026-10-26"
+    "lastmod": "2026-12-09"
 }
