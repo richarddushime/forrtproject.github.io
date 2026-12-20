@@ -102,5 +102,6 @@
     "in-clusters": true,
     "pdf name": "0002.pdf",
     "apa reference": "",
-    "lastmod": "2026-10-26"
+    "approved": "",
+    "lastmod": "2026-12-20"
 }
