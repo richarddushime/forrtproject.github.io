@@ -32,7 +32,7 @@
         "Game-based Learning",
         "Research Skills",
         "academic skills",
-        "critical thinking",
+        "Critical Thinking",
         "Serious Games"
     ],
     "forrt_clusters_new": "Academic Structures and Institutions",
@@ -42,5 +42,5 @@
     "pdf name": "",
     "apa reference": "",
     "approved": "",
-    "lastmod": "2026-12-20"
+    "lastmod": "2027-01-01"
 }
